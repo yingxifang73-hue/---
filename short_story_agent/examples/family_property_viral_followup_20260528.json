@@ -1,0 +1,83 @@
+{
+  "track": "daily_shuangwen",
+  "audience": "female",
+  "target_length": 13000,
+  "preferred_min_chars": 10000,
+  "preferred_max_chars": 20000,
+  "strict_preferred_min": true,
+  "style_knobs": [
+    "local_family_suspense",
+    "family_property_secret",
+    "long_term_abnormal_object",
+    "strong_title_promise",
+    "frontload_property_stakes",
+    "domestic_platform_fit",
+    "chapter_video_logic",
+    "more_abuse",
+    "more_reversal",
+    "more_payoff",
+    "local_culture_review"
+  ],
+  "tags": [
+    "婚姻家庭",
+    "悬疑惊悚",
+    "打脸逆袭",
+    "爽文",
+    "家庭"
+  ],
+  "benchmarks": [
+    {
+      "title": "撬开婆婆锁了八年的檀木盒，我直接报警了",
+      "link": "local://output_short/20260522_150850_family_suspense_abnormal_object_001/full_text.txt",
+      "opening_excerpt": "婆婆病危急救，女主趁乱撬开锁了八年的檀木盒，发现婆家藏着和财产、遗产、公证有关的秘密。",
+      "paywall_excerpt": "读者数据：展现 773、阅读 7、点击率 0.91%，但 15秒/30秒/60秒/触底留存相对不差。说明内容方向有苗头，标题和首屏承诺需要更强。",
+      "user_notes": "这是目前唯一有读者的一本。继续打婆媳/婚姻/财产/家庭悬疑爽文，但下一篇标题要更直给，前 15 个字必须出现婆婆/丈夫/遗产/房产/报警/离婚/转账等强利益点。保留异常物件和法律清算，不照搬檀木盒。"
+    },
+    {
+      "title": "从未见保姆摘口罩，那日我提前回家后当场吓傻",
+      "link": "https://changdunovel.com/t/ec8zr8jSPw0/",
+      "opening_excerpt": "住家保姆长期存在无法解释的异常物件，女主偶然撞破，家庭成员却替对方解释。",
+      "paywall_excerpt": "适合卡点：长期异常第一次失控，家人还在否定女主；女主开始用监控、门禁、票据和旧照片查证。",
+      "user_notes": "借鉴底层机制：长期异常物件 + 完美日常掩护 + 家庭空间破例 + 丈夫压制怀疑 + 女主暗查 + 证据清算。禁止照搬保姆、口罩、提前回家门缝看见摘口罩。"
+    },
+    {
+      "title": "老公承认出轨后，我选择继承全部财产",
+      "link": "https://changdunovel.com/t/CG-NH3QQJlc/",
+      "opening_excerpt": "对方摊牌背叛，主角反手亮出更大的财产或权利底牌。",
+      "paywall_excerpt": "适合卡点：律师电话响起、遗嘱/股权/房产证刚打开、对方刚意识到自己净身出户。",
+      "user_notes": "借鉴：把悬疑秘密最终落到财产、婚姻和现实清算，不要只停在惊悚。"
+    },
+    {
+      "title": "司机退休那天劝我查先生后备箱暗格",
+      "link": "https://changdunovel.com/t/54Vr-yr1GN0/",
+      "opening_excerpt": "长期服务者离开前给出一句警告，女主通过车、暗格、票据、录音等现实物件查出丈夫秘密。",
+      "paywall_excerpt": "适合卡点：暗格打开一半，里面出现足以推翻婚姻和财产关系的证据。",
+      "user_notes": "借鉴：熟人离开前警告、现实物件查证、婚姻财产清算。"
+    }
+  ],
+  "data_feedback": {
+    "winning_local_story": "撬开婆婆锁了八年的檀木盒，我直接报警了",
+    "total_impressions": 773,
+    "total_reads": 7,
+    "click_rate": "0.91%",
+    "retention_signal": "15秒6人、30秒5人、60秒4人、触底3人。样本小，但点进来后留存不差。",
+    "decision": "继续同赛道，不换题材；主要优化标题和首屏承诺。"
+  },
+  "extra_requirements": [
+    "写国内家庭悬疑爽文，不写西方题材。",
+    "必须延续婆媳/婚姻/财产/家庭秘密路线，但不要再写檀木盒。",
+    "标题前 15 个字必须出现强利益点：婆婆、丈夫、遗产、房产证、转账、报警、离婚、律师、公证、保险至少命中两个。",
+    "标题不能只说有秘密，要明确承诺婆家算计、财产真相或女主反杀。",
+    "开头 50 字内必须出现异常动作或证据物件，开头 300 字内必须出现家庭成员对女主的压迫。",
+    "第一章必须有一个现实利益冲突：医药费、房产、遗嘱、转账、保险、孩子抚养权、公司股份至少命中一个。",
+    "前 2 章必须让丈夫、婆婆、大姑姐或亲戚否定女主一次，形成孤立感。",
+    "每章至少推进一个证据点：房产证、转账记录、医院记录、门禁、监控、雇佣合同、录音、聊天记录、律师函。",
+    "结尾必须完成清算：报警、起诉、离婚、冻结财产、公开证据、追回遗产至少命中三项。",
+    "正文保持短句、强对话、强画面，避免报告体、总结体、提纲式水文。"
+  ],
+  "knowledge_base_refs": [
+    "output_short/20260522_150850_family_suspense_abnormal_object_001/full_text.txt",
+    "knowledge_base/patterns/local_blackhorse_20260521.md",
+    "knowledge_base/samples/2026-05-21_从未见保姆摘口罩那日我提前回家后当场吓傻.md"
+  ]
+}

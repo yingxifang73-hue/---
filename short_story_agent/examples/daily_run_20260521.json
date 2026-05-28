@@ -1,0 +1,30 @@
+{
+  "track": "daily_shuangwen",
+  "audience": "male",
+  "target_length": 10000,
+  "style_knobs": [
+    "more_abuse",
+    "more_reversal",
+    "more_payoff",
+    "chapter_video_logic"
+  ],
+  "benchmarks": [
+    {
+      "title": "司机退休那天劝我查先生后备箱暗格",
+      "link": "https://changdunovel.com/t/54Vr-yr1GN0/",
+      "opening_excerpt": "沈莺给周师傅开了十年高薪，完全没料到，在这位被她一直当成左膀右臂的老司机退休这天，她亲自开车送他回几百公里外的长沙老家，等来的却是一句让她后背发凉的叮嘱。",
+      "paywall_excerpt": "后备箱盖缓缓升起，露出里面整整齐齐的摆设。",
+      "ending_excerpt": "",
+      "user_notes": "标题给出隐藏物件和危险提醒。开头立刻让读者想知道暗格里有什么。今天继续写普通爽文，但每章按短视频逻辑：开头铺冲突，中间打脸解决本章矛盾，结尾预热下一章。"
+    },
+    {
+      "title": "被嫌弄脏地，我当天就把自己嫁了！",
+      "link": "https://changdunovel.com/t/IhCZdLXExLw/",
+      "opening_excerpt": "用被嫌弃、被羞辱的场景开头，主角当天做出反击选择。",
+      "paywall_excerpt": "反击动作刚开始，读者还不知道结果时卡住。",
+      "ending_excerpt": "",
+      "user_notes": "借鉴羞辱后的即时反击，不复制人物关系和具体事件。"
+    }
+  ]
+}
+

@@ -1,0 +1,16 @@
+{
+  "type": "object",
+  "required": ["total_score", "verdict", "scores", "revision_priorities", "publish_risk"],
+  "properties": {
+    "total_score": {"type": "number"},
+    "verdict": {
+      "enum": ["publishable", "needs_revision", "rewrite"]
+    },
+    "scores": {"type": "object"},
+    "strongest_moment": {"type": "string"},
+    "fatal_issues": {"type": "array"},
+    "revision_priorities": {"type": "array"},
+    "publish_risk": {"type": "object"}
+  }
+}
+

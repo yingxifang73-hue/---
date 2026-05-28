@@ -1,0 +1,29 @@
+{
+  "track": "columbus_western",
+  "audience": "male",
+  "target_length": 10000,
+  "style_knobs": [
+    "more_abuse",
+    "more_reversal",
+    "more_payoff",
+    "chapter_video_logic"
+  ],
+  "benchmarks": [
+    {
+      "title": "司机退休那天劝我查先生后备箱暗格",
+      "link": "https://changdunovel.com/t/54Vr-yr1GN0/",
+      "opening_excerpt": "退休司机离开前留下警告，主角去查一个被忽视多年的隐藏空间。",
+      "paywall_excerpt": "隐藏空间打开，里面的东西证明亲近之人隐瞒了十年的真相。",
+      "ending_excerpt": "",
+      "user_notes": "把“退休司机+后备箱暗格”的商业结构迁移到西方题材。核心不要复制后备箱，换成古堡地下室、血族密室、狼族祖祠、黑帮酒窖或魔法审判档案。"
+    },
+    {
+      "title": "他有白月光，我有和离书！",
+      "link": "https://changdunovel.com/t/MVD-lpI9o3I/",
+      "opening_excerpt": "关系背叛和离场底牌同时出现，读者马上知道主角要反击。",
+      "paywall_excerpt": "底牌刚亮出、对方刚意识到不对时卡住。",
+      "ending_excerpt": "",
+      "user_notes": "迁移为狼人命运伴侣拒绝、吸血鬼血契解除、贵族婚约作废等西方设定。"
+    }
+  ]
+}

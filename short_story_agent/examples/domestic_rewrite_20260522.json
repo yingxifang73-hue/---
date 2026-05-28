@@ -1,0 +1,58 @@
+{
+  "track": "daily_shuangwen",
+  "audience": "female",
+  "target_length": 12000,
+  "preferred_min_chars": 10000,
+  "preferred_max_chars": 20000,
+  "strict_preferred_min": true,
+  "style_knobs": [
+    "more_abuse",
+    "more_reversal",
+    "more_payoff",
+    "chapter_video_logic",
+    "local_culture_review",
+    "domestic_platform_fit",
+    "avoid_western_worldbuilding"
+  ],
+  "tags": [
+    "其他",
+    "打脸逆袭",
+    "女性成长",
+    "都市日常",
+    "爽文"
+  ],
+  "benchmarks": [
+    {
+      "title": "情深错付，便是终章!",
+      "link": "https://changdunovel.com/t/UH2p_xak6cg/",
+      "opening_excerpt": "都市职场/投资创业壳里的情感错付与清醒终局。开头必须有公开羞辱、利益剥夺或旧情背刺。",
+      "paywall_excerpt": "卡在公开场合刚亮出商业证据、投资人刚意识到真正有价值的人是谁、前任刚发现自己拿到的是空壳时。",
+      "user_notes": "借鉴：旧情羞辱 + 商业误判 + 专业证据 + 公开打脸 + 终止关系。必须有会议、合同、股权、投资人、邮件、源文件、审计等本地商业锚点。"
+    },
+    {
+      "title": "老公承认出轨后，我选择继承全部财产",
+      "link": "https://changdunovel.com/t/CG-NH3QQJlc/",
+      "opening_excerpt": "对方摊牌背叛，主角反手亮出更大的财产或权利底牌。",
+      "paywall_excerpt": "适合卡点：律师电话响起、遗嘱/股权/房产证刚打开、对方刚意识到自己净身出户。",
+      "user_notes": "借鉴：出轨、财产、继承、合同、转账、律师、家庭压力。本篇可使用资产和公司控制权，但不要直接照搬婚姻出轨。"
+    },
+    {
+      "title": "从未见保姆摘口罩，那日我提前回家后当场吓傻",
+      "link": "https://changdunovel.com/t/ec8zr8jSPw0/",
+      "opening_excerpt": "长期异常 + 某日破例 + 当场震惊。用一个具体物件制造强悬念。",
+      "paywall_excerpt": "适合卡点：监控画面打开、口罩刚摘下、隐藏身份刚露出。",
+      "user_notes": "借鉴异常物件和卡点方式。本篇不写保姆，使用公章、合同暗格、监控、录音或源文件作为核心物件。"
+    }
+  ],
+  "extra_requirements": [
+    "不要写西方题材，不要写狼人、吸血鬼、古堡、贵族、魔法。",
+    "标题必须一眼爽文，带背叛、查证、继承、夺权、净身出局、当场打脸等强承诺。",
+    "正文必须符合中国用户阅读习惯：短句、强对话、具体证据链、现实利益。",
+    "每章都要有本章冲突、本章小爽点和下一章预热，不能只做铺垫。",
+    "总字数必须超过 6000 字，优先 10000-20000 字。"
+  ],
+  "failed_submission_notes": [
+    "上一篇西方征稿未通过签约标准，后续先减少世界观门槛和陌生名词，优先国内强代入爽文。",
+    "投稿前需要重点检查：开头是否够狠，标题是否够直给，前 300 字是否让读者立刻知道主角被欺负且即将反杀。"
+  ]
+}

@@ -1,0 +1,34 @@
+{
+  "type": "object",
+  "required": ["recommended_track", "recommended_audience", "benchmark_reports", "shared_pattern"],
+  "properties": {
+    "recommended_track": {
+      "enum": ["columbus_western", "daily_shuangwen"]
+    },
+    "recommended_audience": {
+      "enum": ["male", "female"]
+    },
+    "benchmark_reports": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "title",
+          "title_promise",
+          "opening_hook",
+          "core_emotion",
+          "core_trope",
+          "concrete_hook_object",
+          "reversal_engine",
+          "paywall_or_ad_breakpoint",
+          "what_to_borrow_as_structure",
+          "what_not_to_copy"
+        ]
+      }
+    },
+    "shared_pattern": {
+      "type": "object"
+    }
+  }
+}
+

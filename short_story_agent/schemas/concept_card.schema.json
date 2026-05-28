@@ -1,0 +1,27 @@
+{
+  "type": "object",
+  "required": [
+    "working_title",
+    "track",
+    "audience",
+    "one_sentence_hook",
+    "core_abuse",
+    "core_object",
+    "hidden_truth",
+    "reversal_engine",
+    "final_payoff"
+  ],
+  "properties": {
+    "working_title": {"type": "string"},
+    "track": {"enum": ["columbus_western", "daily_shuangwen"]},
+    "audience": {"enum": ["male", "female"]},
+    "one_sentence_hook": {"type": "string"},
+    "core_abuse": {"type": "string"},
+    "core_object": {"type": "string"},
+    "hidden_truth": {"type": "string"},
+    "reversal_engine": {"type": "string"},
+    "final_payoff": {"type": "string"},
+    "similarity_safety": {"type": "string"}
+  }
+}
+

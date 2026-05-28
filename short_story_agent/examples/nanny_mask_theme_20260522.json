@@ -1,0 +1,63 @@
+{
+  "track": "daily_shuangwen",
+  "audience": "female",
+  "target_length": 12000,
+  "preferred_min_chars": 10000,
+  "preferred_max_chars": 20000,
+  "strict_preferred_min": true,
+  "style_knobs": [
+    "local_family_suspense",
+    "long_term_abnormal_object",
+    "domestic_platform_fit",
+    "chapter_video_logic",
+    "more_abuse",
+    "more_reversal",
+    "more_payoff",
+    "local_culture_review"
+  ],
+  "tags": [
+    "婚姻家庭",
+    "悬疑惊悚",
+    "打脸逆袭",
+    "爽文",
+    "家庭"
+  ],
+  "benchmarks": [
+    {
+      "title": "从未见保姆摘口罩，那日我提前回家后当场吓傻",
+      "link": "https://changdunovel.com/t/ec8zr8jSPw0/",
+      "opening_excerpt": "住家保姆多年表现完美，却始终不摘口罩；女主一次提前回家，从厨房门缝看到异常，立刻意识到这个家里藏着秘密。",
+      "paywall_excerpt": "适合卡点：保姆长期异常物件第一次失控，家人还在替她解释；女主开始用家庭空间里的监控、门禁、票据和旧照片查证。",
+      "user_notes": "借鉴底层机制：长期异常物件 + 完美日常掩护 + 家庭空间破例 + 丈夫压制怀疑 + 女主暗查 + 证据清算。禁止照搬保姆、口罩、提前回家门缝看见摘口罩。"
+    },
+    {
+      "title": "司机退休那天劝我查先生后备箱暗格",
+      "link": "https://changdunovel.com/t/54Vr-yr1GN0/",
+      "opening_excerpt": "长期服务者离开前给出一句警告，女主通过车、暗格、票据、录音等现实物件查出丈夫秘密。",
+      "paywall_excerpt": "适合卡点：暗格打开一半，里面出现足以推翻婚姻和财产关系的证据。",
+      "user_notes": "借鉴：熟人离开前警告、现实物件查证、婚姻财产清算。可以和家庭异常物件流结合。"
+    },
+    {
+      "title": "老公承认出轨后，我选择继承全部财产",
+      "link": "https://changdunovel.com/t/CG-NH3QQJlc/",
+      "opening_excerpt": "对方摊牌背叛，主角反手亮出更大的财产或权利底牌。",
+      "paywall_excerpt": "适合卡点：律师电话响起、遗嘱/股权/房产证刚打开、对方刚意识到自己净身出户。",
+      "user_notes": "借鉴：把悬疑秘密最终落到财产、婚姻和现实清算，不要只停在惊悚。"
+    }
+  ],
+  "extra_requirements": [
+    "下一篇写国内家庭悬疑爽文，不写西方题材。",
+    "不要复刻保姆、口罩、提前回家门缝看见摘口罩；只迁移长期异常物件机制。",
+    "建议新设定从月嫂、护工、家教、司机、保洁、老人陪护里选一个，异常物件从白手套、黑围巾、旧药盒、反扣相框、钥匙串、储物间、旧手机里选一个。",
+    "标题必须是长期异常 + 某日破例 + 当场震惊，例如“我家护工从不摘白手套，那晚我看见她握着婆婆遗嘱发抖”。实际生成时要重新起更强标题。",
+    "开头 50 字内出现异常物件，开头 300 字内出现第一次破例或失控反应。",
+    "前 2 章必须让丈夫、婆婆或亲戚替异常合理化一次，让女主被否定。",
+    "每章至少推进一个现实证据点：孩子、监控、医院记录、门禁、雇佣合同、转账、旧照片、报警。",
+    "结尾必须完成清算：孩子安全、财产、婚姻、雇佣关系、报警或起诉至少命中两项。",
+    "正文保持短句、强对话、强画面，避免报告体、总结体、提纲式水文。"
+  ],
+  "knowledge_base_refs": [
+    "knowledge_base/samples/2026-05-21_从未见保姆摘口罩那日我提前回家后当场吓傻.md",
+    "knowledge_base/patterns/local_blackhorse_20260521.md"
+  ]
+}

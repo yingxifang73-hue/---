@@ -1,0 +1,28 @@
+{
+  "type": "object",
+  "required": [
+    "title",
+    "track",
+    "target_length",
+    "logline",
+    "protagonist",
+    "main_antagonist",
+    "core_object",
+    "truth_ladder",
+    "abuse_to_payoff_contract"
+  ],
+  "properties": {
+    "title": {"type": "string"},
+    "track": {"type": "string"},
+    "target_length": {"type": "integer"},
+    "logline": {"type": "string"},
+    "protagonist": {"type": "object"},
+    "main_antagonist": {"type": "object"},
+    "key_supporting_roles": {"type": "array"},
+    "core_object": {"type": "object"},
+    "truth_ladder": {"type": "array"},
+    "abuse_to_payoff_contract": {"type": "object"},
+    "forbidden_similarity_notes": {"type": "array"}
+  }
+}
+

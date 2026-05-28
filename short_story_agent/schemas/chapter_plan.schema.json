@@ -1,0 +1,34 @@
+{
+  "type": "object",
+  "required": ["chapter_count", "chapters", "overall_payoff_map"],
+  "properties": {
+    "chapter_count": {"type": "integer"},
+    "chapters": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "chapter",
+          "word_target",
+          "chapter_job",
+          "opening_bomb",
+          "mandatory_beats",
+          "emotion_curve",
+          "reader_question",
+          "ad_or_paywall_breakpoint",
+          "end_hook"
+        ],
+        "properties": {
+          "chapter": {"type": "integer"},
+          "word_target": {"type": "integer"},
+          "mandatory_beats": {
+            "type": "array",
+            "minItems": 5
+          }
+        }
+      }
+    },
+    "overall_payoff_map": {"type": "object"}
+  }
+}
+
